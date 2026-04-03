@@ -1,9 +1,9 @@
 [submodule "backend"]
 	path = backend
-	url = ../ailevel_backend
+	url = https://github.com/bmorobotics/ailevel_backend.git
 [submodule "agents"]
 	path = agents
-	url = ../ailevel_agents
+	url = https://github.com/bmorobotics/ailevel_agents.git
 [submodule "mobile"]
 	path = mobile
-	url = ../ailevel_mobile
+	url = https://github.com/bmorobotics/ailevel_mobile.git
