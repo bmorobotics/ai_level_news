@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/Repo/ailevel_agents/**)",
+      "Read(//d/Repo/ailevel_mobile/lib/**)"
+    ]
+  }
+}

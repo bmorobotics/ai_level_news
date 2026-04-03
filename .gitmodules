@@ -1,0 +1,9 @@
+[submodule "backend"]
+	path = backend
+	url = ../ailevel_backend
+[submodule "agents"]
+	path = agents
+	url = ../ailevel_agents
+[submodule "mobile"]
+	path = mobile
+	url = ../ailevel_mobile
