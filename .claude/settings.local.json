@@ -2,7 +2,13 @@
   "permissions": {
     "allow": [
       "Read(//d/Repo/ailevel_agents/**)",
-      "Read(//d/Repo/ailevel_mobile/lib/**)"
+      "Read(//d/Repo/ailevel_mobile/lib/**)",
+      "Bash(netstat -ano)",
+      "Read(//d/Repo/ailevel_mobile/**)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter create:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter build:*)"
     ]
   }
 }
