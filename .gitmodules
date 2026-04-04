@@ -7,3 +7,6 @@
 [submodule "mobile"]
 	path = mobile
 	url = https://github.com/bmorobotics/ailevel_mobile.git
+[submodule "web"]
+	path = web
+	url = https://github.com/bmorobotics/ailevel_web.git
